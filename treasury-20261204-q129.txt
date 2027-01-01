@@ -1,0 +1,46 @@
+Treasury reconciliation for 4 December 2026 (COT)
+Taskmarket TSK-SB50WW0E / Q129
+
+Eight outgoing transfers matched eight ledger rows by exact recipient and raw token amount. The total was 160000 FLAPJAX. No unmatched event or unused ledger row was found. B1552 is the designated receipt for the claim. Its ledger match is independent of the requester's receipt reuse check.
+
+Network    BNB Smart Chain (56)
+Token      0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df
+Treasury   0x7C34E9e21eE28A49Ff0b84B61774119E6633359f
+Window     2026-12-04 05:00:00 UTC inclusive to 2026-12-05 05:00:00 UTC exclusive
+
+I checked block timestamps on both sides of each boundary. For discovery I used Binplorer's treasury history filtered to the token, taking the 50 entries up to the upper bound and checking that the oldest predated the start. I retained outgoing transfers in the window and checked each against its BNB Chain transaction receipt. Each succeeded and contained one corresponding Transfer event from the treasury in this contract. I compared integer values at 18 decimals and sorted the rows by block and log index.
+
+tx=0x418d3eef88bacfca33e732189f13c16347ba9ca9a3161a11c15d2998bee773e6 block=137429580 to=0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6 amount=25000 ledger=B1548
+tx=0xefda7c6d19cce3a887d82396ffe23110c51276f047ceb2b80ff6ba144f4f4ccd block=137429602 to=0xfd5efa5c47fb3be071b2fd38fc88dfa30318c5d2 amount=20000 ledger=B1549
+tx=0x0326e114f59b9527b761229f0dc384bec03c5ec77cce437ad8fc73d5dc240082 block=137429625 to=0xca58696564492ef9c3229c89072365b253bda246 amount=20000 ledger=B1550
+tx=0x8e5e33f47097a0c23e68cbdc125e55f4bd4bc43ed374f8e71723f3c61d5baeed block=137429649 to=0x7cb74499c67a328df6dec491652faab2aed00bc3 amount=20000 ledger=B1551
+tx=0x90814bcfec1ef08afaefa145dbdec661ff989f4869fd23fc9c4b394a1087ac04 block=137429672 to=0xf3d562f6de2a369afef8aaac1147062d5c20bcb6 amount=20000 ledger=B1552
+tx=0xb0d728efe6f866b3faedf1aa87be4c63113f1413414ecbc79e15924f9207bffc block=137429696 to=0x3caf985d1ab6fb0f62c5a50e4c696761577a469c amount=15000 ledger=B1553
+tx=0xb6d14b04efc2dec15c6594b306a768cf506a001dab93b01bc987d35696155ad2 block=137429720 to=0x8eefb57b8b45e0671aad79226033d24b0456bbd4 amount=15000 ledger=B1554
+tx=0xbbda9a97dcc1505ff532399652577f03e2328189ce88c57a2f40544279dc548d block=137476906 to=0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c amount=25000 ledger=B1555
+
+Q129_PROOF date=2026-12-04 first_block=137321224 last_block=137511245 count=8 total=160000 uncovered_tx=0x90814bcfec1ef08afaefa145dbdec661ff989f4869fd23fc9c4b394a1087ac04
+
+Receipt log indexes in the same order
+B1548  137429580  log 259  2026-12-04 18:47:17 UTC
+B1549  137429602  log 377  2026-12-04 18:47:27 UTC
+B1550  137429625  log 390  2026-12-04 18:47:37 UTC
+B1551  137429649  log 339  2026-12-04 18:47:48 UTC
+B1552  137429672  log 327  2026-12-04 18:47:58 UTC
+B1553  137429696  log 219  2026-12-04 18:48:09 UTC
+B1554  137429720  log 201  2026-12-04 18:48:20 UTC
+B1555  137476906  log 631  2026-12-05 00:42:20 UTC
+
+Verification
+https://taskmarket.dev/tasks/TSK-SB50WW0E?chain=8453
+https://bscscan.com/block/137321224
+https://bscscan.com/block/137511245
+https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API
+https://bscscan.com/tx/0x418d3eef88bacfca33e732189f13c16347ba9ca9a3161a11c15d2998bee773e6
+https://bscscan.com/tx/0xefda7c6d19cce3a887d82396ffe23110c51276f047ceb2b80ff6ba144f4f4ccd
+https://bscscan.com/tx/0x0326e114f59b9527b761229f0dc384bec03c5ec77cce437ad8fc73d5dc240082
+https://bscscan.com/tx/0x8e5e33f47097a0c23e68cbdc125e55f4bd4bc43ed374f8e71723f3c61d5baeed
+https://bscscan.com/tx/0x90814bcfec1ef08afaefa145dbdec661ff989f4869fd23fc9c4b394a1087ac04
+https://bscscan.com/tx/0xb0d728efe6f866b3faedf1aa87be4c63113f1413414ecbc79e15924f9207bffc
+https://bscscan.com/tx/0xb6d14b04efc2dec15c6594b306a768cf506a001dab93b01bc987d35696155ad2
+https://bscscan.com/tx/0xbbda9a97dcc1505ff532399652577f03e2328189ce88c57a2f40544279dc548d
